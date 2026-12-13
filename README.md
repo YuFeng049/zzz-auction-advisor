@@ -2,7 +2,7 @@
 
 [**下载 Windows 最新版**](https://github.com/YuFeng049/zzz-auction-advisor/releases/latest) · [历史版本与更新说明](https://github.com/YuFeng049/zzz-auction-advisor/releases) · [B 站反馈](https://space.bilibili.com/23731694)
 
-在发布页展开 **Assets**，下载以 `.exe` 结尾的估值器。无需下载 Source code 压缩包。
+在发布页展开 **Assets**，下载估值器的 `.zip` 发布包并解压。无需下载 GitHub 自动生成的 `Source code` 压缩包。
 
 通过识别游戏窗口里的棋盘和线索，估算整箱价值、价格区间和出价上限，推荐线索及竞拍预算。仅支持 Windows PC 版，支持新贵场、富豪场，暂不支持大众场。推荐星见雅或叶瞬光，其他代理人使用通用估值。
 
